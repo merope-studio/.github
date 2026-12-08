@@ -31,7 +31,7 @@ six is the limit of what the eye can see unaided.
 | 3 | [merope.dev](https://merope.dev/projects/merope-dev) | The studio itself — landing page, notes, changelogs, and the design system everything else inherits. | [ahmedsaed/merope](https://github.com/ahmedsaed/merope) |
 | 3 | [Pleione](https://merope.dev/projects/pleione) | An IPTV player for LG and Samsung TVs. Your own playlists and accounts, a real programme guide, and every screen laid out for a remote with four arrows on it. | [ahmedsaed/pleione](https://github.com/ahmedsaed/pleione) |
 | 4 | [Lithophane Cube Maker](https://merope.dev/projects/lithophane-maker) | Five photos in, a 3D-printable lithophane lamp out — four sides, a top, and the frame that holds them, built entirely in your browser and free down to the fifth panel. | [ahmedsaed/lithophane-maker](https://github.com/ahmedsaed/lithophane-maker) |
-| 5 | [makhzan](https://merope.dev/projects/makhzan) | The hardware store Egypt does not have. One place to find what a project needs — wood, metal, electronics, springs, pipe — assembled from the shops that already sell it. | — |
+| 5 | [makhzan](https://merope.dev/projects/makhzan) | The hardware store Egypt does not have. One place to find what a project needs — wood, metal, electronics, springs, pipe — assembled from the shops that already sell it. | [ahmedsaed/makhzan](https://github.com/ahmedsaed/makhzan) |
 
 <sub>1 flagship · 2 established · 3 live · 4 working · 5 faint · 6 naked-eye limit</sub>
 
